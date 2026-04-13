@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/dindigalapradeepthi-netizen.github.io/todo-app/static/css/main.e6c13ad2.css",
+    "main.js": "/dindigalapradeepthi-netizen.github.io/todo-app/static/js/main.e46d307f.js",
+    "static/js/453.a75d08ec.chunk.js": "/dindigalapradeepthi-netizen.github.io/todo-app/static/js/453.a75d08ec.chunk.js",
+    "index.html": "/dindigalapradeepthi-netizen.github.io/todo-app/index.html",
+    "main.e6c13ad2.css.map": "/dindigalapradeepthi-netizen.github.io/todo-app/static/css/main.e6c13ad2.css.map",
+    "main.e46d307f.js.map": "/dindigalapradeepthi-netizen.github.io/todo-app/static/js/main.e46d307f.js.map",
+    "453.a75d08ec.chunk.js.map": "/dindigalapradeepthi-netizen.github.io/todo-app/static/js/453.a75d08ec.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.e46d307f.js"
+  ]
+}
